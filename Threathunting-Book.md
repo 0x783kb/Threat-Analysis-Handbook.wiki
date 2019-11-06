@@ -21,9 +21,9 @@ Welcome to the MyLife wiki!
 
 # 凭证访问
 
-[T1003-Windows-基于DCC2凭证获取](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1003-win-DCC2-mimikatz%E5%87%AD%E8%AF%81%E8%BD%AC%E5%82%A8.md)
+[T1003-win-基于DCC2凭证获取](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1003-win-DCC2-mimikatz%E5%87%AD%E8%AF%81%E8%BD%AC%E5%82%A8.md)
 
-[T1003-windows-基于LSA凭证获取](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1003-win-LSA-mimikatz%E5%87%AD%E8%AF%81%E8%BD%AC%E5%82%A8.md)
+[T1003-win-基于LSA凭证获取](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1003-win-LSA-mimikatz%E5%87%AD%E8%AF%81%E8%BD%AC%E5%82%A8.md)
 
 [T1003-win-SAM-Reg凭证获取](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1003-win-SAM-reg%E5%87%AD%E8%AF%81%E8%BD%AC%E5%82%A8.md)
 
