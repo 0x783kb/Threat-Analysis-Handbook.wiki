@@ -81,7 +81,7 @@ Welcome to the MyLife wiki!
 
 [T1158-linux-隐藏文件和目录](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1158-linux-%E9%9A%90%E8%97%8F%E6%96%87%E4%BB%B6%E5%92%8C%E7%9B%AE%E5%BD%95.md)
 
-[T1222-linux-文件权限修改](T1222-linux-文件权限修改https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1222-linux-%E6%96%87%E4%BB%B6%E6%9D%83%E9%99%90%E4%BF%AE%E6%94%B9.md)
+[T1222-linux-文件权限修改](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1222-linux-%E6%96%87%E4%BB%B6%E6%9D%83%E9%99%90%E4%BF%AE%E6%94%B9.md)
 
 
 
