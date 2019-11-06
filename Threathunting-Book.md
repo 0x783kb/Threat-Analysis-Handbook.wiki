@@ -1,4 +1,3 @@
-Welcome to the MyLife wiki!
 # 初始访问
 
 [T1078-win-多账户同时登陆](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1078-win-%E5%A4%9A%E8%B4%A6%E6%88%B7%E5%90%8C%E6%97%B6%E7%99%BB%E9%99%86.md)
