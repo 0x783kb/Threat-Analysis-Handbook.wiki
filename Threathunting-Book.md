@@ -15,6 +15,12 @@
 
 # 发现
 
+[T1007-系统服务发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1007-win-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1%E5%8F%91%E7%8E%B0.md)
+
+[T1016-win-系统网络配置发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1016-win-%E7%B3%BB%E7%BB%9F%E7%BD%91%E7%BB%9C%E9%85%8D%E7%BD%AE%E5%8F%91%E7%8E%B0.md)
+
+[T1033-系统所有者/用户发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1033-%E7%B3%BB%E7%BB%9F%E6%89%80%E6%9C%89%E8%80%85%E5%8F%8A%E7%94%A8%E6%88%B7%E5%8F%91%E7%8E%B0.md)
+
 [T1069-AD特权组用户枚举](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1069-AD%E7%89%B9%E6%9D%83%E7%BB%84%E7%94%A8%E6%88%B7%E6%9E%9A%E4%B8%BE.md)
 
 [T1069-本地特权组用户枚举](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1069-%E6%9C%AC%E5%9C%B0%E7%89%B9%E6%9D%83%E7%BB%84%E7%94%A8%E6%88%B7%E6%9E%9A%E4%B8%BE.md)
@@ -32,6 +38,8 @@
 [T1003-win-SAM-Reg凭证获取](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1003-win-SAM-reg%E5%87%AD%E8%AF%81%E8%BD%AC%E5%82%A8.md)
 
 [T1003-win-明文-Procdump凭证转储](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1003-win-%E6%98%8E%E6%96%87-Procdump%E5%87%AD%E8%AF%81%E8%BD%AC%E5%82%A8.md)
+
+[T1003-win-基于DCsysnc凭证获取](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1003-win-DCsysnc-%E5%87%AD%E8%AF%81%E8%BD%AC%E5%82%A8.md)
 
 [T1040-linux-网络嗅探](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1040-linux-%E7%BD%91%E7%BB%9C%E5%97%85%E6%8E%A2.md)
 
@@ -88,7 +96,3 @@
 [T1158-linux-隐藏文件和目录](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1158-linux-%E9%9A%90%E8%97%8F%E6%96%87%E4%BB%B6%E5%92%8C%E7%9B%AE%E5%BD%95.md)
 
 [T1222-linux-文件权限修改](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1222-linux-%E6%96%87%E4%BB%B6%E6%9D%83%E9%99%90%E4%BF%AE%E6%94%B9.md)
-
-
-
-
