@@ -21,6 +21,8 @@
 
 [T1033-系统所有者/用户发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1033-%E7%B3%BB%E7%BB%9F%E6%89%80%E6%9C%89%E8%80%85%E5%8F%8A%E7%94%A8%E6%88%B7%E5%8F%91%E7%8E%B0.md)
 
+[T1049-win-系统网络连接发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1049-win-%E7%B3%BB%E7%BB%9F%E7%BD%91%E7%BB%9C%E8%BF%9E%E6%8E%A5%E5%8F%91%E7%8E%B0.md)
+
 [T1069-AD特权组用户枚举](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1069-AD%E7%89%B9%E6%9D%83%E7%BB%84%E7%94%A8%E6%88%B7%E6%9E%9A%E4%B8%BE.md)
 
 [T1069-本地特权组用户枚举](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1069-%E6%9C%AC%E5%9C%B0%E7%89%B9%E6%9D%83%E7%BB%84%E7%94%A8%E6%88%B7%E6%9E%9A%E4%B8%BE.md)
