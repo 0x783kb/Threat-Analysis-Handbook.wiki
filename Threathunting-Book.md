@@ -31,6 +31,8 @@
 
 [T1087-linux-帐户发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1087-linux-%E5%B8%90%E6%88%B7%E5%8F%91%E7%8E%B0.md)
 
+[T1124-系统时间发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1124-%E7%B3%BB%E7%BB%9F%E6%97%B6%E9%97%B4%E5%8F%91%E7%8E%B0.md)
+
 # 凭证访问
 
 [T1003-Windows-基于DCC2凭证获取](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1003-win-DCC2-mimikatz%E5%87%AD%E8%AF%81%E8%BD%AC%E5%82%A8.md)
