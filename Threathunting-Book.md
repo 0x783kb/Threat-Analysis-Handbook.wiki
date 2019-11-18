@@ -19,9 +19,15 @@
 
 [T1016-win-系统网络配置发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1016-win-%E7%B3%BB%E7%BB%9F%E7%BD%91%E7%BB%9C%E9%85%8D%E7%BD%AE%E5%8F%91%E7%8E%B0.md)
 
+[T1018-win-远程系统发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1018-win-%E8%BF%9C%E7%A8%8B%E7%B3%BB%E7%BB%9F%E5%8F%91%E7%8E%B0.md)
+
 [T1033-系统所有者/用户发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1033-%E7%B3%BB%E7%BB%9F%E6%89%80%E6%9C%89%E8%80%85%E5%8F%8A%E7%94%A8%E6%88%B7%E5%8F%91%E7%8E%B0.md)
 
 [T1049-win-系统网络连接发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1049-win-%E7%B3%BB%E7%BB%9F%E7%BD%91%E7%BB%9C%E8%BF%9E%E6%8E%A5%E5%8F%91%E7%8E%B0.md)
+
+[T1049-bloodhound使用](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1049-bloodhound%E4%BD%BF%E7%94%A8.md)
+
+[T1057-win-进程发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1057-win-%E8%BF%9B%E7%A8%8B%E5%8F%91%E7%8E%B0.md)
 
 [T1069-AD特权组用户枚举](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1069-AD%E7%89%B9%E6%9D%83%E7%BB%84%E7%94%A8%E6%88%B7%E6%9E%9A%E4%B8%BE.md)
 
@@ -29,9 +35,13 @@
 
 [T1082-win-系统信息发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1082-win-%E7%B3%BB%E7%BB%9F%E4%BF%A1%E6%81%AF%E5%8F%91%E7%8E%B0.md)
 
+[T1083-win-文件和目录发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1083-win-%E6%96%87%E4%BB%B6%E5%92%8C%E7%9B%AE%E5%BD%95%E5%8F%91%E7%8E%B0.md)
+
 [T1087-linux-帐户发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1087-linux-%E5%B8%90%E6%88%B7%E5%8F%91%E7%8E%B0.md)
 
 [T1124-系统时间发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1124-%E7%B3%BB%E7%BB%9F%E6%97%B6%E9%97%B4%E5%8F%91%E7%8E%B0.md)
+
+[T1135-win-网络共享发现](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1135-win-%E7%BD%91%E7%BB%9C%E5%85%B1%E4%BA%AB%E5%8F%91%E7%8E%B0.md)
 
 # 凭证访问
 
@@ -72,6 +82,8 @@
 [T1169-linux-Sudo](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1169-linux-Sudo.md)
 
 # 持久性
+
+[T1098-win-账户操作](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1098-win-%E8%B4%A6%E6%88%B7%E6%93%8D%E4%BD%9C.md)
 
 [T1136-linux-创建账户](https://github.com/12306Bro/Threathunting-book/blob/master/Threathuntingbook/T1136-linux-%E5%88%9B%E5%BB%BA%E8%B4%A6%E6%88%B7.md)
 
