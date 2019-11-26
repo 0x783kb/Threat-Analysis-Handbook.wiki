@@ -17,6 +17,8 @@
 
 [T1007-系统服务发现](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%86%85%E9%83%A8%E4%BE%A6%E6%9F%A5/T1007-win-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1%E5%8F%91%E7%8E%B0.md)
 
+[T1010-win-应用程序窗口发现](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%86%85%E9%83%A8%E4%BE%A6%E6%9F%A5/T1010-win-%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E7%AA%97%E5%8F%A3%E5%8F%91%E7%8E%B0.md)
+
 [T1012-win-查询注册表](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%86%85%E9%83%A8%E4%BE%A6%E6%9F%A5/T1012-win-%E6%9F%A5%E8%AF%A2%E6%B3%A8%E5%86%8C%E8%A1%A8.md)
 
 [T1016-win-系统网络配置发现](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%86%85%E9%83%A8%E4%BE%A6%E6%9F%A5/T1016-win-%E7%B3%BB%E7%BB%9F%E7%BD%91%E7%BB%9C%E9%85%8D%E7%BD%AE%E5%8F%91%E7%8E%B0.md)
@@ -27,7 +29,7 @@
 
 [T1049-win-系统网络连接发现](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%86%85%E9%83%A8%E4%BE%A6%E6%9F%A5/T1049-win-%E7%B3%BB%E7%BB%9F%E7%BD%91%E7%BB%9C%E8%BF%9E%E6%8E%A5%E5%8F%91%E7%8E%B0.md)
 
-[T1049-bloodhound使用](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%86%85%E9%83%A8%E4%BE%A6%E6%9F%A5/T1049-bloodhound%E4%BD%BF%E7%94%A8.md)
+[T1049-bloodhound使用](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%86%85%E9%83%A8%E4%BE%A6%E6%9F%A5/T1049-win-bloodhound%E4%BD%BF%E7%94%A8.md)
 
 [T1057-win-进程发现](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%86%85%E9%83%A8%E4%BE%A6%E6%9F%A5/T1057-win-%E8%BF%9B%E7%A8%8B%E5%8F%91%E7%8E%B0.md)
 
@@ -63,6 +65,8 @@
 
 [T1003-win-基于DCsysnc凭证获取](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%87%AD%E8%AF%81%E8%8E%B7%E5%8F%96/T1003-win-DCsysnc-%E5%87%AD%E8%AF%81%E8%BD%AC%E5%82%A8.md)
 
+[T1003-windows-基于SPN凭证获取](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%87%AD%E8%AF%81%E8%8E%B7%E5%8F%96/T1003-win-SPN-%E5%87%AD%E8%AF%81%E8%BD%AC%E5%82%A8.md)
+
 [T1040-linux-网络嗅探](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%87%AD%E8%AF%81%E8%8E%B7%E5%8F%96/T1040-linux-%E7%BD%91%E7%BB%9C%E5%97%85%E6%8E%A2.md)
 
 [T1081-linux-文件中的凭据](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%87%AD%E8%AF%81%E8%8E%B7%E5%8F%96/T1081-linux-%E6%96%87%E4%BB%B6%E4%B8%AD%E7%9A%84%E5%87%AD%E6%8D%AE.md)
@@ -74,6 +78,8 @@
 [T1139-linux-Bash历史](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%87%AD%E8%AF%81%E8%8E%B7%E5%8F%96/T1139-linux-Bash%E5%8E%86%E5%8F%B2.md)
 
 [T1145-linux-私钥](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%87%AD%E8%AF%81%E8%8E%B7%E5%8F%96/T1145-linux-%E7%A7%81%E9%92%A5.md)
+
+[T1208-win-kerberosing](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%87%AD%E8%AF%81%E8%8E%B7%E5%8F%96/T1208-win-kerberosing.md)
 
 [T1503-来自Web浏览器的凭证](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%87%AD%E8%AF%81%E8%8E%B7%E5%8F%96/T1503-win-%E6%9D%A5%E8%87%AAweb%E6%B5%8F%E8%A7%88%E5%99%A8%E7%9A%84%E5%87%AD%E8%AF%81.md)
 
