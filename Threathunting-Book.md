@@ -9,6 +9,8 @@
 
 # 执行
 
+[T1047-win-通过WMIC创建远程进程](https://github.com/12306Bro/Threathunting-book/blob/master/%E6%89%A7%E8%A1%8C/T1047-win-%E9%80%9A%E8%BF%87WMIC%E5%88%9B%E5%BB%BA%E8%BF%9C%E7%A8%8B%E8%BF%9B%E7%A8%8B.md)
+
 [T1059-win-进程生成CMD](https://github.com/12306Bro/Threathunting-book/blob/master/%E6%89%A7%E8%A1%8C/T1059-win-%E8%BF%9B%E7%A8%8B%E7%94%9F%E6%88%90CMD.md)
 
 [T1064-linux-脚本](https://github.com/12306Bro/Threathunting-book/blob/master/%E6%89%A7%E8%A1%8C/T1064-linux-%E8%84%9A%E6%9C%AC.md)
@@ -85,6 +87,8 @@
 
 # 横向移动
 
+[T1028-win-远程powershell会话](https://github.com/12306Bro/Threathunting-book/blob/master/%E6%A8%AA%E5%90%91%E7%A7%BB%E5%8A%A8/T1028-win-%E8%BF%9C%E7%A8%8Bpowershell%E4%BC%9A%E8%AF%9D.md)
+
 [T1077-win-管理员共享](https://github.com/12306Bro/Threathunting-book/blob/master/%E6%A8%AA%E5%90%91%E7%A7%BB%E5%8A%A8/T1077-win-%E7%AE%A1%E7%90%86%E5%91%98%E5%85%B1%E4%BA%AB.md)
 
 # 权限提升
@@ -106,6 +110,10 @@
 [T1156-linux-.bash_profile and .bashrc](https://github.com/12306Bro/Threathunting-book/blob/master/%E6%8C%81%E4%B9%85%E6%80%A7/T1156-linux-.bash_profile%20and%20.bashrc.md)
 
 [T1166-linux-Setuid and Setgid](https://github.com/12306Bro/Threathunting-book/blob/master/%E6%8C%81%E4%B9%85%E6%80%A7/T1166-linux-Setuid%20and%20Setgid.md)
+
+# 命令与控制
+
+[T1090-win-端口转发代理](https://github.com/12306Bro/Threathunting-book/blob/master/%E5%91%BD%E4%BB%A4%E4%B8%8E%E6%8E%A7%E5%88%B6/T1090-win-%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91%E4%BB%A3%E7%90%86.md)
 
 # 防御逃避
 
